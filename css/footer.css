@@ -58,9 +58,9 @@
 
 .container-footer {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
+  align-items: baseline;
   flex-direction: row;
-  margin-left: 0;
 }
 
 .footerinst:hover,
@@ -87,7 +87,7 @@
 }
 
 .footer-subscription {
-  margin-left: 80px;
+  margin-left: auto;
 }
 
 .footer .subscription-title {
@@ -110,7 +110,7 @@
   background: transparent;
   color: #fff;
   font-size: 12px;
-  line-height: 2;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   box-shadow: 0 4px 4px rgb(0 0 0 / 15%);
   transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -121,7 +121,7 @@
 }
 
 .subscription-form input:focus {
-  border-color: #4d5ae5;
+  border-color: #31d0aa;
   outline: none;
 }
 
@@ -137,7 +137,9 @@
   border-radius: 4px;
   background: #4d5ae5;
   color: #fff;
+  font-size: 16px;
   font-weight: 500;
+  line-height: 1.5;
   letter-spacing: 0.04em;
   cursor: pointer;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -145,7 +147,7 @@
 
 .subscription-form button:hover,
 .subscription-form button:focus {
-  background-color: #404bbf;
+  background-color: #31d0aa;
 }
 
 .subscription-form svg {
