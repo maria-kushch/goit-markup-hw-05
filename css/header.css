@@ -1,0 +1,107 @@
+.logo {
+  color: #4d5ae5;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.studio {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #2e2f42;
+  text-decoration: none;
+}
+
+.li-nav {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+  text-decoration: none;
+  display: inline-block;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  transition: color 250ms ease-in-out;
+}
+
+.li-nav:hover,
+.li-nav:focus {
+  color: #404bbf;
+}
+
+.li-address:hover,
+.li-address:focus {
+  color: #404bbf;
+}
+
+.li-address {
+  color: #434455;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  font-style: normal;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  transition: color 250ms ease-in-out;
+}
+
+.ul-address {
+  list-style: none;
+}
+
+.ul-features {
+  list-style: none;
+}
+
+.container-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: flex-start;
+  flex-direction: row;
+}
+.header {
+  border-bottom: 1px solid #e7e9fc;
+}
+
+.ul-features {
+  display: flex;
+  gap: 40px;
+  margin-right: 340px;
+}
+
+.ul-address {
+  display: flex;
+  gap: 40px;
+}
+
+.logo {
+  margin-right: 76px;
+}
+
+.li-nav.features {
+  position: relative;
+  color: #404bbf;
+}
+
+.li-nav.features::after {
+  content: '';
+  position: absolute;
+  border-radius: 2px;
+  width: 100%;
+  height: 4px;
+  background-color: #404bbf;
+  left: 0;
+  bottom: 0;
+}

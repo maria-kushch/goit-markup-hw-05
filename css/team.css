@@ -1,0 +1,120 @@
+.team-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11111;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.images-team,
+.images {
+  list-style: none;
+}
+
+.teambg {
+  background-color: #f4f4fd;
+  padding: 120px 0;
+}
+
+.images-team li {
+  background-color: #fff;
+}
+
+.images-team h3,
+.images-team p {
+  text-align: center;
+}
+
+.ourteam-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.ourteam-p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #434455;
+}
+
+.images-team {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1128px;
+  margin: 72px auto 0;
+  padding: 0;
+}
+
+.team-card {
+  border-radius: 0 0 4px 4px;
+  width: 264px;
+  width: 264px;
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
+}
+
+.containerteam {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+  padding: 32px 16px;
+}
+
+.teammateimg {
+  display: block;
+}
+
+.container-team img {
+  display: block;
+}
+
+.teaminst,
+.teamtwitter,
+.teamfacebook,
+.teamlinkedin {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #f4f4fd;
+  background-color: #4d5ae5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 250ms ease-in-out;
+}
+
+.teamsocials {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 24px;
+  margin-bottom: 6px;
+}
+
+.teaminst:hover,
+.teamtwitter:hover,
+.teamfacebook:hover,
+.teamlinkedin:hover {
+  background-color: #404bbf;
+}
+
+.teaminst:focus,
+.teamtwitter:focus,
+.teamfacebook:focus,
+.teamlinkedin:focus {
+  background-color: #404bbf;
+}
